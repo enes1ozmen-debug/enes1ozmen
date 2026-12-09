@@ -1,29 +1,43 @@
-# Hi, I'm Enes 👋
+# Hi, I'm Enes Özmen 👋
 
 ### Aspiring SOC Analyst | Cybersecurity
 
-I'm currently developing my skills in Security Operations, threat detection, and incident response.
+I'm building practical cybersecurity skills through hands-on labs, security investigations, and continuous learning.
 
-My main areas of interest include:
+## 🔐 Technical Focus
 
-- Security Information and Event Management (SIEM)
-- Windows Event Log Analysis
-- Network Traffic Analysis
-- Threat Intelligence
-- Incident Detection and Response
+- SOC Operations and Alert Triage
+- SIEM — Splunk
+- Windows Security Event Analysis
+- Microsoft Sysmon
+- Network Traffic Analysis — Wireshark
+- Threat Intelligence and IOC Analysis
+- MITRE ATT&CK Framework
+- Incident Documentation and Response
 
-### Tools & Technologies
+## 🧪 Featured Project
 
-- **SIEM:** Splunk
-- **Network Analysis:** Wireshark
-- **Operating Systems:** Windows, Linux
-- **Programming:** Python
-- **Security Frameworks:** MITRE ATT&CK
+**[SOC Home Lab](https://github.com/enes1ozmen-debug/soc-home-lab)**
 
-### Current Focus
+A practical cybersecurity portfolio covering:
 
-Building practical cybersecurity labs, investigating security events, and documenting hands-on projects.
+- Windows Event Log investigations
+- Failed logon detection
+- Process creation analysis
+- DNS and TCP traffic investigation
+- Splunk queries and detection rules
+- Threat intelligence analysis
 
-### Projects
+## 🎯 Career Goal
 
-Coming soon...
+Seeking an entry-level SOC Analyst (Tier 1) opportunity to develop my skills in security monitoring, threat detection, and incident response.
+
+## 🌍 Languages
+
+- Turkish — Native
+- English — Learning
+- Russian — Learning
+
+## 📫 Connect With Me
+
+- GitHub: [enes1ozmen-debug](https://github.com/enes1ozmen-debug)
