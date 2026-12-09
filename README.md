@@ -32,11 +32,16 @@ A practical cybersecurity portfolio covering:
 
 Seeking an entry-level SOC Analyst (Tier 1) opportunity to develop my skills in security monitoring, threat detection, and incident response.
 
-## 🌍 Languages
+## Education & Language Certificates
+
+- **Russian Preparatory Education** — Kazan State Academy of Veterinary Medicine, Kazan, Russia
+- **Russian Language Certificate** — Kazan State Academy of Veterinary Medicine
+
+## Languages
 
 - Turkish — Native
-- English — Learning
-- Russian — Learning
+- Russian — Certificate obtained; proficiency level not specified
+- English — Currently improving
 
 ## 📫 Connect With Me
 
